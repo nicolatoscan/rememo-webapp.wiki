@@ -49,8 +49,8 @@ To authenticate users jwt are used. On a login or signup a token is retrieved fr
 
 ## CI
 ### Netlify
-[![Netlify Status](https://api.netlify.com/api/v1/badges/7a5e41ee-fd64-4bef-9763-2099a7f22df6/deploy-status)](https://app.netlify.com/sites/affectionate-poitras-963187/deploys)
-Heruku is linked to the repository and builds and host the application on each commit at: https://rememo.nicolatoscan.dev/
+[![Netlify Status](https://api.netlify.com/api/v1/badges/7a5e41ee-fd64-4bef-9763-2099a7f22df6/deploy-status)](https://app.netlify.com/sites/affectionate-poitras-963187/deploys) <br>
+Netlify is linked to the repository and builds and host the application on each commit at: https://rememo.nicolatoscan.dev/
 
 ## Environment
 To run the application the following environment variables are needed:
