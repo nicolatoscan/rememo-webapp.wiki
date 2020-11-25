@@ -10,7 +10,7 @@ Taras Rashkevych - [TarasRashkevych99](https://github.com/TarasRashkevych99)
 This project consists of a [vue.js](https://vuejs.org/) Web Application written in Typescript.
 
 ## API
-The api used bu this web application are being developed at https://github.com/nicolatoscan/rememo-api <br>
+The api used by this web application are being developed at https://github.com/nicolatoscan/rememo-api <br>
 You can find there a README and wiki on how it's being developed.
 
 ## Live demo
