@@ -7,7 +7,7 @@ Nicola Toscan - [nicolatoscan](https://github.com/nicolatoscan)<br>
 Taras Rashkevych - [TarasRashkevych99](https://github.com/TarasRashkevych99)
 
 ## Overview
-This project consist's of a [vue.js](https://vuejs.org/) Web Application written in Typescript.
+This project consists of a [vue.js](https://vuejs.org/) Web Application written in Typescript.
 
 ## API
 The api used bu this web application are being developed at https://github.com/nicolatoscan/rememo-api <br>
